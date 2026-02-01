@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../Day 08"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Day 9.1"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Day 9"
+	}
+}
